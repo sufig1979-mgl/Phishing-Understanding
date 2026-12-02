@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learn | CampusConnect</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h2>CampusConnect</h2>
+<nav>
+<a href="index.html">Home</a>
+<a href="learn.html">Learn</a>
+<a href="quiz.html">Knowledge Check</a>
+</nav>
+</header>
+
+<main>
+<h1>Common Phishing Warning Signs</h1>
+<p>Phishing messages imitate trusted organizations to trick people into clicking links or sharing sensitive information.</p>
+
+<h2>1. Unexpected Urgency</h2>
+<p>Messages threatening account closure or demanding immediate action can be suspicious.</p>
+
+<h2>2. Suspicious Sender</h2>
+<p>Check the complete sender email address. A familiar display name does not prove the sender is genuine.</p>
+
+<h2>3. Unusual Links</h2>
+<p>Inspect a link's destination before opening it. Avoid unfamiliar or unexpected links.</p>
+
+<h2>4. Requests for Passwords</h2>
+<p>Never share passwords or verification codes in response to unexpected emails.</p>
+
+<h2>How to Stay Safe</h2>
+<ul>
+<li>Verify unexpected messages through official channels.</li>
+<li>Use multi-factor authentication.</li>
+<li>Report suspicious emails to IT support.</li>
+<li>Never enter credentials on unverified websites.</li>
+</ul>
+
+<a href="quiz.html">Take the Knowledge Check</a>
+</main>
+</body>
+</html>
